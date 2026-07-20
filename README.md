@@ -21,13 +21,13 @@ Edit `.env`:
   client. Leave blank for a public (SPA/native, PKCE-only) client — the app
   auto-switches to `token_endpoint_auth_method=none` + PKCE.
 - `OIDC_REDIRECT_URI` — must be registered on the client in Authgear.
-  Defaults to `http://localhost:5000/callback`.
+  Defaults to `http://localhost:15001/callback`.
 - `ALLOW_INSECURE_REQUESTS=true` — only needed if testing against a local
   `http://` Authgear instance (no TLS).
 
-Register `http://localhost:5000/callback` (or your custom `PORT`/
+Register `http://localhost:15001/callback` (or your custom `PORT`/
 `OIDC_REDIRECT_URI`) as an allowed Redirect URI on the Authgear client, and
-`http://localhost:5000/` as a Post Logout Redirect URI if you want RP-initiated
+`http://localhost:15001/` as a Post Logout Redirect URI if you want RP-initiated
 logout to work.
 
 ## Run
@@ -36,7 +36,7 @@ logout to work.
 npm start
 ```
 
-Open http://localhost:5000, click **Log in**, authenticate with Authgear,
+Open http://localhost:15001, click **Log in**, authenticate with Authgear,
 and you'll land back on a page showing the ID token claims, UserInfo
 response, and raw token response — useful for verifying claims, scopes, and
 token shape match what your library integration expects.
