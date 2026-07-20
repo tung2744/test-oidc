@@ -1,0 +1,17 @@
+{
+  "name": "oidc-test-client",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal OIDC Relying Party for testing an IdP (e.g. Authgear) via the standard Authorization Code + PKCE flow.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "openid-client": "^6.8.4"
+  }
+}
